@@ -1,0 +1,169 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background: #000;
+  overflow: hidden;
+}
+
+/* Grid background */
+.grid-background {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.grid-container {
+  width: 90%;
+  max-width: 1420px;
+  height: 100%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  border-left: 1px solid rgba(255, 255, 255, 0.10);
+  border-right: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.grid-container span {
+  border-right: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.grid-container span:last-child {
+  border-right: none;
+}
+
+.hero-title {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: clamp(72px, 14vw, 200px);
+  font-weight: 300;
+  line-height: 0.85;
+  letter-spacing: -0.06em;
+  text-transform: uppercase;
+  padding: 120px 5%;
+  margin-left: -53px;
+  margin-top: -10px;
+}
+
+.hero-title span {
+  display: block;
+  white-space: nowrap;
+}
+
+.line-one {
+  margin-left: 30px;
+}
+
+.line-two {
+  margin-left: 26%;
+}
+
+.circle {
+    width: 902px;
+    height: 902px;
+    background-color: #E904EC;
+    border-radius: 50%;
+    position: absolute;
+    left: 16%;
+    top: 52%;
+    z-index: 4;
+}
+
+.blur {
+    position: absolute;
+
+    width: 100%;
+    height: 810px;
+
+    top: 76%;
+    left: 0;
+
+    z-index: 5;
+}
+
+.blur-box {
+    position: absolute;
+    inset: 0;
+    background: transparent;
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.person {
+    position: absolute;
+
+    height: 122%;
+    width: auto;
+
+    bottom: 0;
+    left: 47%;
+
+    transform: translateX(-50%);
+
+    z-index: 2;
+}
+
+.hori-banner {
+    position: relative;
+    width: 100%;
+    min-height: 170px;
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+
+    align-items: center;
+
+    padding: 0 4%;
+    box-sizing: border-box;
+
+    color: white;
+    z-index: 20;
+   margin-top: 40px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand img {
+    width: 83px;
+   height: 65px;
+}
+
+.brand h1 {
+    font-size: 40px;
+    font-weight: 300;
+    white-space: nowrap;
+}
+
+.center-text {
+    justify-self: center;
+}
+
+.center-text p,
+.right-text p {
+    font-size: 14px;
+    line-height: 1.4;
+    font-weight: 400;
+}
+
+.right-text {
+    justify-self: end;
+}
+}
